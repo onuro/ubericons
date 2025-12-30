@@ -1,0 +1,30 @@
+{
+  "name": "uber-icons-vue",
+  "version": "1.0.0",
+  "description": "Uber Icons for Vue 3",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node ../../scripts/generateVue.js"
+  },
+  "peerDependencies": {
+    "vue": ">=3.0.0"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "vue",
+    "vue3",
+    "uber-icons"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ubericons/uber-icons"
+  }
+}

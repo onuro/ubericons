@@ -1,0 +1,25 @@
+{
+  "name": "uber-icons",
+  "version": "1.0.0",
+  "description": "Uber Icons - A collection of beautiful SVG icons",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "icons"
+  ],
+  "scripts": {
+    "build": "node ../../scripts/build.js"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "uber-icons"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ubericons/uber-icons"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "uber-icons-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Uber Icons - A collection of 5340+ beautiful icons",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:react": "node scripts/generateReact.js",
+    "build:vue": "node scripts/generateVue.js"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "react": "^18.2.0",
+    "vue": "^3.4.0"
+  },
+  "license": "MIT"
+}

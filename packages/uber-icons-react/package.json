@@ -1,0 +1,29 @@
+{
+  "name": "uber-icons-react",
+  "version": "1.0.0",
+  "description": "Uber Icons for React",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node ../../scripts/generateReact.js"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "react",
+    "uber-icons"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ubericons/uber-icons"
+  }
+}
